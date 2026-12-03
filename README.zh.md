@@ -27,7 +27,7 @@ Codex 把每个会话存成一条扁平条目流（`thread_history_1.sqlite:thre
 从 Git 安装：
 
 ```text
-git+https://github.com/yzxdd123/dsh-codex-import.git#<commit>
+git+https://github.com/yzxdd123/dsh-codex-session-import.git#<commit>
 ```
 
 ## 配置
@@ -67,3 +67,4 @@ DSH 格式校验有两条容易踩的规则，这里都已经处理：`user/mess
 ## 许可
 
 MIT
+
