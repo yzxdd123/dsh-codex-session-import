@@ -1,5 +1,7 @@
 # dsh-codex-import
 
+[English](README.md) | 中文
+
 把 Codex（CLI 与桌面版）的历史会话导入 DeepSeek Harness，变成**可继续对话**的真实会话，并按原工作目录归回对应项目工作区。
 
 ## 它做什么
