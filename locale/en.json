@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Codex import",
+    "description": "Import Codex conversation history as resumable DeepSeek Harness Sessions, filed back under their original project workspaces.",
+    "detail": "docs/DETAIL.md"
+  }
+}

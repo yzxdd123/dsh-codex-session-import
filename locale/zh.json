@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Codex 会话导入",
+    "description": "把 Codex 的历史会话导入成 DeepSeek Harness 里可继续对话的会话，并按原来的工作目录归回对应项目。",
+    "detail": "docs/DETAIL.md"
+  }
+}
