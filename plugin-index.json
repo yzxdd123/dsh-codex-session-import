@@ -50,7 +50,7 @@
           "engines": {
             "dsh": ">=0.2.2-rc.5"
           },
-          "publishTimestamp": 1796302775,
+          "publishTimestamp": 1796305176,
           "source": {
             "commit": "713d51a45eede4cf2969444f0f2891867a90b81c",
             "type": "git",
@@ -62,7 +62,7 @@
         "zh": "把 Codex 历史会话导入成可继续对话的 DSH 会话，并按原工作目录归回对应项目。",
         "en": "Import Codex conversation history as resumable DSH Sessions, filed under their original project workspaces."
       },
-      "name": "dsh-codex-import"
+      "name": "dsh-codex-session-import"
     }
   ],
   "description": {
