@@ -27,14 +27,14 @@
   },
   "plugins": [
     {
-      "homepage": "https://github.com/yzxdd123/dsh-codex-import#readme",
+      "homepage": "https://github.com/yzxdd123/dsh-codex-session-import#readme",
       "title": {
         "zh": "Codex 会话导入",
         "en": "Codex import"
       },
       "icon": "icon.svg",
       "repository": {
-        "url": "https://github.com/yzxdd123/dsh-codex-import"
+        "url": "https://github.com/yzxdd123/dsh-codex-session-import"
       },
       "metadata": {
         "labels": [
@@ -50,11 +50,11 @@
           "engines": {
             "dsh": ">=0.2.2-rc.5"
           },
-          "publishTimestamp": 1796305226,
+          "publishTimestamp": 1796305544,
           "source": {
-            "commit": "e3ba76fdfe7425a4412c50a7c39fdb37533f6d06",
+            "commit": "3004e77d3f85cb588ca3039e13f13f2f1563c546",
             "type": "git",
-            "url": "https://github.com/yzxdd123/dsh-codex-import.git"
+            "url": "https://github.com/yzxdd123/dsh-codex-session-import.git"
           }
         }
       ],
