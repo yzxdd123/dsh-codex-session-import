@@ -36,9 +36,9 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yzxdd123/dsh-codex-import.git"
+    "url": "git+https://github.com/yzxdd123/dsh-codex-session-import.git"
   },
-  "homepage": "https://github.com/yzxdd123/dsh-codex-import#readme",
+  "homepage": "https://github.com/yzxdd123/dsh-codex-session-import#readme",
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
@@ -46,6 +46,7 @@
   },
   "author": "yzxdd123",
   "bugs": {
-    "url": "https://github.com/yzxdd123/dsh-codex-import/issues"
+    "url": "https://github.com/yzxdd123/dsh-codex-session-import/issues"
   }
 }
+
