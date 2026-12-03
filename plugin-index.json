@@ -1,0 +1,73 @@
+{
+  "metadata": {
+    "labels": {
+      "import": {
+        "title": {
+          "zh": "导入",
+          "en": "Import"
+        }
+      },
+      "codex": {
+        "title": {
+          "zh": "Codex",
+          "en": "Codex"
+        }
+      },
+      "sessions": {
+        "title": {
+          "zh": "会话",
+          "en": "Sessions"
+        }
+      }
+    }
+  },
+  "title": {
+    "zh": "yzxdd123 插件",
+    "en": "yzxdd123 plugins"
+  },
+  "plugins": [
+    {
+      "homepage": "https://github.com/yzxdd123/dsh-codex-import#readme",
+      "title": {
+        "zh": "Codex 会话导入",
+        "en": "Codex import"
+      },
+      "icon": "icon.svg",
+      "repository": {
+        "url": "https://github.com/yzxdd123/dsh-codex-import"
+      },
+      "metadata": {
+        "labels": [
+          "import",
+          "codex",
+          "sessions"
+        ]
+      },
+      "author": "yzxdd123",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          },
+          "publishTimestamp": 1796302775,
+          "source": {
+            "commit": "713d51a45eede4cf2969444f0f2891867a90b81c",
+            "type": "git",
+            "url": "https://github.com/yzxdd123/dsh-codex-import.git"
+          }
+        }
+      ],
+      "description": {
+        "zh": "把 Codex 历史会话导入成可继续对话的 DSH 会话，并按原工作目录归回对应项目。",
+        "en": "Import Codex conversation history as resumable DSH Sessions, filed under their original project workspaces."
+      },
+      "name": "dsh-codex-import"
+    }
+  ],
+  "description": {
+    "zh": "一些 DeepSeek Harness 小插件",
+    "en": "Small DeepSeek Harness bundles"
+  },
+  "format": 1
+}
