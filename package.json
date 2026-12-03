@@ -1,5 +1,5 @@
 {
-  "name": "dsh-codex-import",
+  "name": "dsh-codex-session-import",
   "version": "0.1.0",
   "description": "Import Codex conversation history into DeepSeek Harness as resumable Sessions, filed back under their original projects.",
   "license": "MIT",
@@ -43,5 +43,9 @@
     "bundle": {
       "patch": "./cordis.patch.yml"
     }
+  },
+  "author": "yzxdd123",
+  "bugs": {
+    "url": "https://github.com/yzxdd123/dsh-codex-import/issues"
   }
 }
