@@ -27,7 +27,7 @@ Import is idempotent: every written thread is recorded in `<DSH_HOME>/codex-impo
 From Git:
 
 ```text
-git+https://github.com/yzxdd123/dsh-codex-import.git#<commit>
+git+https://github.com/yzxdd123/dsh-codex-session-import.git#<commit>
 ```
 
 ## Configuration
@@ -67,3 +67,4 @@ Two rules from DSH's format validation are easy to get wrong, and both are encod
 ## License
 
 MIT
+
