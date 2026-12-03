@@ -1,5 +1,7 @@
 # dsh-codex-import
 
+English | [中文](README.zh.md)
+
 Import Codex (CLI and desktop) conversation history into DeepSeek Harness as real, **resumable** Sessions — filed back under the project Workspace each conversation belonged to.
 
 ## What it does
