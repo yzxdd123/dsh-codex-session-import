@@ -2,6 +2,7 @@
 # It reads the Codex databases read-only and writes DSH Sessions; no UI, no network.
 - insert:
     - id: codex-import
-      name: dsh-codex-import
+      name: dsh-codex-session-import
       config:
         groupByProject: true
+
